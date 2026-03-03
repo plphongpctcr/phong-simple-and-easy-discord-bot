@@ -19,7 +19,7 @@
   "author": "plphongpctcr",
   "license": "ISC",
   "dependencies": {
-    "underscore": "1.7.0",
+    "underscore": "1.13.8",
     "underscore.string": "3.0.3",
     "porter-stemmer": "0.9.1"
   },
